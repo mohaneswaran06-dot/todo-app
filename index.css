@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color:rgb(153, 17, 17);
+  }
+  .todo-app {
+    background-color: white;
+    max-width: 650px;
+    width: 100%;
+    border-radius: 20px;
+    margin: 150px auto auto 340px;
+    padding: 10px;
+  }
+  
+  .header {
+    display: flex;
+    align-items: center;
+    margin: 10px;
+  }
+  
+  .todo-input {
+    width: 550px;
+    margin: 20px;
+    background-color: gainsboro;
+    display: flex;
+    border-radius: 30px;
+    padding: 15px;
+    position: relative;
+  }
+  
+  input {
+    flex: 1;
+    border: none;
+    border-style: none;
+    outline: none;
+    background: transparent;
+    font-size: 25px;
+  }
+  button {
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-radius: 30px;
+    padding: 13px;
+    border: none;
+    outline: none;
+    background-color:black;
+    color: white;
+    font-size: 30px;
+  }
+  button:hover{
+    background-color: crimson;
+    color: black;
+  }
+  .todo-img {
+    height: 50px;
+    width: 50px;
+  }
+  .todo-task {
+    position: relative;
+    margin: 10px;
+  }
+  
+  ul li {
+    list-style: none;
+    margin: 20px;
+    padding: 5px;
+    font-size: 25px;
+    cursor: pointer;
+  }
+  
+  ul li::before {
+    content: "";
+    position: absolute;
+   
+    width: 28px;
+    height: 28px;
+    background-size: cover;
+    left: 30px;
+  }
+  
+  ul li.complete {
+    color: grey;
+    text-decoration: line-through;
+  }
+  
+  /* ul li.complete::before {
+   
+  } */
+  
+  ul li span {
+    position: absolute;
+    right: 50px;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    text-align: center;
+  }
+  
+  ul li span:hover {
+    background-color: grey;
+    color: white;
+  }
